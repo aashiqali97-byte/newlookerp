@@ -1,0 +1,16 @@
+{
+  "name": "New Look Academy ERP",
+  "description": "Premium School Management ERP featuring Tally-style financial reporting, real-time fee tracking, student lifecycle management, and detailed PDF/Excel exports.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API",
+    "Fee Collection",
+    "Student Information System",
+    "Smart Reporting",
+    "WhatsApp Integration",
+    "Offline Support",
+    "PWA Ready"
+  ]
+}
